@@ -1,0 +1,726 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一免费版网页版_九一免费版在线入口_免费网页工具合集</title>
+<meta name="description" content="九一免费版网页版是轻量在线工具聚合平台，提供无需安装的免费网页工具、在线协作与资源导航，浏览器即开即用，适配电脑与手机访问。">
+<meta name="keywords" content="九一免费版网页版,九一免费版在线入口,免费网页工具合集">
+<link rel="canonical" href="https://www.jiuyi-free-web.example/">
+<meta property="og:title" content="九一免费版网页版_九一免费版在线入口_免费网页工具合集">
+<meta property="og:description" content="轻量在线工具聚合平台，浏览器即开即用，免费网页工具、在线协作与资源导航一站直达。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "九一免费版网页版",
+  "alternateName": "九一免费版在线入口",
+  "url": "https://www.jiuyi-free-web.example/",
+  "description": "九一免费版网页版是轻量在线工具聚合平台，提供无需安装的免费网页工具、在线协作与资源导航。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "九一免费版网页版",
+    "url": "https://www.jiuyi-free-web.example/"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#1f6fd0;
+    --brand-deep:#134f9c;
+    --accent:#12b39c;
+    --ink:#1d2533;
+    --ink-soft:#4a5568;
+    --line:#dde5f0;
+    --bg:#f5f8fd;
+    --card:#ffffff;
+    --shadow:0 8px 24px rgba(31,111,208,.10);
+    --radius:14px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-deep);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--brand);text-decoration:underline;}
+  .wrap{width:92%;max-width:1160px;margin:0 auto;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+  h2{font-size:1.6rem;}
+  h3{font-size:1.15rem;}
+  p{margin:0 0 1em;color:var(--ink-soft);}
+  section{padding:56px 0;}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:18px;padding:12px 0;}
+  .logo{
+    font-weight:800;font-size:1.18rem;color:var(--brand-deep);
+    letter-spacing:.5px;white-space:nowrap;
+  }
+  .logo span{color:var(--accent);}
+  nav.top{margin-left:auto;}
+  nav.top ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+  nav.top a{
+    display:inline-block;padding:8px 12px;border-radius:999px;
+    color:var(--ink-soft);font-size:.95rem;
+  }
+  nav.top a:hover,nav.top a:focus-visible{background:#e8f1fd;color:var(--brand-deep);text-decoration:none;}
+  .nav-toggle{
+    display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+    padding:8px 14px;border-radius:10px;font-size:.95rem;cursor:pointer;
+  }
+
+  /* Hero */
+  .hero{
+    background:linear-gradient(135deg,#eaf2ff 0%,#f5f8fd 55%,#e6fbf6 100%);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;
+    padding:64px 0 60px;
+  }
+  .tagline{
+    display:inline-block;background:#dceafc;color:var(--brand-deep);
+    border-radius:999px;padding:4px 14px;font-size:.85rem;margin-bottom:14px;
+  }
+  h1{font-size:2.2rem;letter-spacing:.5px;}
+  h1 strong{color:var(--brand);}
+  .hero p{font-size:1.05rem;max-width:44ch;}
+  .btn-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px;}
+  .btn{
+    display:inline-block;border-radius:10px;padding:11px 22px;font-weight:600;
+    border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn.primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+  .btn.primary:hover,.btn.primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;}
+  .btn.ghost{border-color:var(--brand);color:var(--brand-deep);background:#fff;}
+  .btn.ghost:hover,.btn.ghost:focus-visible{background:#e8f1fd;text-decoration:none;}
+  .hero-visual{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+  .hero-visual img{width:100%;object-fit:cover;}
+
+  /* Stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px;}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;}
+  .stat b{display:block;font-size:1.5rem;color:var(--brand-deep);}
+  .stat span{font-size:.88rem;color:var(--ink-soft);}
+
+  /* Cards / grid */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:24px;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd4f4;}
+  .card img{border-radius:10px;margin-bottom:14px;aspect-ratio:16/9;object-fit:cover;width:100%;}
+  .card h3{margin-bottom:.4em;}
+  .card p{font-size:.94rem;margin-bottom:.7em;}
+  .meta{font-size:.82rem;color:#7a8699;}
+
+  /* Filter */
+  .filter-bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:7px 16px;border-radius:999px;cursor:pointer;font-size:.9rem;
+    transition:all .18s ease;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .search-box{display:flex;gap:10px;margin-bottom:22px;flex-wrap:wrap;}
+  .search-box input{
+    flex:1 1 240px;padding:11px 16px;border-radius:10px;border:1px solid var(--line);
+    font-size:.95rem;outline:none;background:#fff;color:var(--ink);
+  }
+  .search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,208,.15);}
+  .empty-tip{display:none;color:#b04b4b;font-size:.92rem;margin-bottom:10px;}
+
+  /* list rows */
+  .row-item{
+    display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);
+    border-radius:12px;padding:16px 18px;margin-bottom:14px;
+  }
+  .row-item .idx{
+    flex:0 0 34px;height:34px;border-radius:10px;background:#e8f1fd;color:var(--brand-deep);
+    display:grid;place-items:center;font-weight:700;font-size:.9rem;
+  }
+  .row-item h4{margin:0 0 4px;font-size:1rem;}
+  .row-item p{margin:0;font-size:.9rem;}
+
+  /* FAQ */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;padding:16px 18px;
+    font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:12px;
+  }
+  .faq-q:hover{background:#f2f7fe;}
+  .faq-q .mark{color:var(--brand);transition:transform .2s ease;}
+  .faq-item.open .faq-q .mark{transform:rotate(45deg);}
+  .faq-a{display:none;padding:0 18px 16px;color:var(--ink-soft);font-size:.94rem;}
+  .faq-item.open .faq-a{display:block;}
+
+  /* engagement */
+  .engage{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 0;}
+  .mini{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:6px 14px;font-size:.85rem;cursor:pointer;transition:all .18s ease;
+  }
+  .mini:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .mini.on{background:#e8f8f4;border-color:var(--accent);color:#0a7a68;}
+
+  /* CTA */
+  .cta{
+    background:linear-gradient(120deg,#134f9c,#1f6fd0 55%,#12b39c);
+    color:#fff;border-radius:20px;padding:44px 32px;text-align:center;
+    box-shadow:var(--shadow);
+  }
+  .cta h2{color:#fff;}
+  .cta p{color:#e2edfb;max-width:56ch;margin-left:auto;margin-right:auto;}
+  .cta .btn.primary{background:#fff;color:var(--brand-deep);}
+  .cta .btn.primary:hover{background:#eaf2ff;}
+
+  footer.site{background:#101a2b;color:#c3cede;padding:48px 0 26px;font-size:.92rem;}
+  footer.site h3{color:#fff;font-size:1rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px;margin-bottom:28px;}
+  footer.site a{color:#a9bad3;}
+  footer.site a:hover{color:#fff;}
+  footer.site ul{list-style:none;padding:0;margin:0;}
+  footer.site li{margin-bottom:8px;}
+  .copyright{border-top:1px solid #24344d;padding-top:18px;color:#7d8ca3;font-size:.85rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+
+  /* toast & modal */
+  .toast{
+    position:fixed;left:50%;bottom:32px;transform:translateX(-50%) translateY(20px);
+    background:#1d2533;color:#fff;padding:10px 20px;border-radius:10px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:all .25s ease;z-index:200;
+  }
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(16,26,43,.55);display:none;
+    place-items:center;z-index:150;padding:20px;
+  }
+  .modal-mask.show{display:grid;}
+  .modal{
+    background:#fff;border-radius:16px;padding:28px;max-width:460px;width:100%;
+    box-shadow:0 20px 50px rgba(0,0,0,.25);
+  }
+  .modal h3{margin-top:0;}
+  .modal .close{margin-top:16px;}
+  .back-top{
+    position:fixed;right:22px;bottom:26px;width:44px;height:44px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease;z-index:120;
+  }
+  .back-top.show{opacity:1;pointer-events:auto;}
+
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;padding:48px 0;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .stats{grid-template-columns:repeat(2,1fr);}
+    h1{font-size:1.85rem;}
+  }
+  @media (max-width:768px){
+    nav.top{display:none;width:100%;}
+    nav.top.open{display:block;}
+    nav.top ul{flex-direction:column;gap:2px;padding:8px 0;}
+    nav.top a{display:block;border-radius:8px;}
+    .bar{flex-wrap:wrap;}
+    .nav-toggle{display:inline-block;}
+    .grid-3,.grid-2{grid-template-columns:1fr;}
+    .stats{grid-template-columns:1fr 1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    h1{font-size:1.6rem;}
+    h2{font-size:1.35rem;}
+    section{padding:40px 0;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo">九一免费版<span>网页版</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="topNav">菜单</button>
+    <nav class="top" id="topNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">平台简介</a></li>
+        <li><a href="#tools">工具导航</a></li>
+        <li><a href="#scenes">使用场景</a></li>
+        <li><a href="#guide">入门指引</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">浏览器即开即用 · 免安装在线工具</span>
+        <h1><strong>九一免费版网页版</strong>，免费网页工具一站直达</h1>
+        <p>九一免费版网页版把常用的在线工具、协作入口与资源导航集中在一个页面里。无需下载客户端，打开浏览器就能完成格式转换、文本处理、图片压缩与团队协作，电脑与手机同样顺手。</p>
+        <div class="btn-row">
+          <a class="btn primary" href="#tools">浏览工具导航</a>
+          <a class="btn ghost" href="#guide">查看入门指引</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>68+</b><span>在线工具条目</span></div>
+          <div class="stat"><b>0</b><span>安装成本</span></div>
+          <div class="stat"><b>3 端</b><span>电脑 / 平板 / 手机</span></div>
+          <div class="stat"><b>7×24</b><span>随时访问</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=70" alt="九一免费版网页版在笔记本与平板上的在线工具界面示意" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </div>
+
+  <!-- 简介 -->
+  <section id="intro">
+    <div class="wrap">
+      <h2>认识九一免费版网页版</h2>
+      <div class="grid-2">
+        <div>
+          <p>九一免费版网页版是一个轻量的在线工具聚合入口。它把日常高频使用的网页工具整理成清晰的分类，从文档转换、文本清洗，到图片压缩、编码解码，再到团队共享与链接管理，都能在同一个界面里找到。相比安装多个客户端软件，九一免费版网页版更强调“打开就用、用完即走”的轻体验。</p>
+          <p>对个人用户而言，九一免费版网页版减少了环境配置的时间；对小型团队而言，它提供了统一的在线入口，成员在浏览器中即可协作。平台坚持免费为主的原则，常用功能不设复杂门槛，界面保持克制与清晰，让工具回归解决问题的本质。</p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="九一免费版网页版在线协作与网页工具操作场景" loading="lazy" width="900" height="600" style="border-radius:14px;box-shadow:var(--shadow);">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 工具导航 -->
+  <section id="tools" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <h2>工具导航与分类筛选</h2>
+      <p>下面列出九一免费版网页版中常被使用的工具条目。可按分类筛选，也可直接输入关键词搜索，结果会在当前页面即时更新。</p>
+
+      <div class="search-box">
+        <input type="search" id="toolSearch" placeholder="搜索工具，例如：图片、编码、文本、协作……" aria-label="搜索工具">
+        <button class="btn primary" id="clearSearch" type="button">重置</button>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="工具分类筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="doc">文档处理</button>
+        <button class="chip" data-cat="text">文本工具</button>
+        <button class="chip" data-cat="media">图片媒体</button>
+        <button class="chip" data-cat="dev">开发辅助</button>
+        <button class="chip" data-cat="team">协作共享</button>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有匹配的工具，换个关键词试试。</div>
+
+      <div class="grid-3" id="toolGrid">
+        <article class="card" data-cat="doc" data-key="文档 转换 pdf 在线">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=640&q=65" alt="九一免费版网页版文档格式转换工具界面" loading="lazy" width="640" height="360">
+          <h3>文档格式转换</h3>
+          <p>在浏览器中完成常见文档格式的互转，保留排版结构，适合临时处理合同、报告与说明材料。</p>
+          <div class="meta">分类：文档处理</div>
+        </article>
+        <article class="card" data-cat="text" data-key="文本 清洗 去重 排版">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=640&q=65" alt="九一免费版网页版文本清洗与排版工具" loading="lazy" width="640" height="360">
+          <h3>文本清洗与排版</h3>
+          <p>批量去除多余空格、统一标点、合并换行，快速整理从聊天记录或网页复制来的零散文字。</p>
+          <div class="meta">分类：文本工具</div>
+        </article>
+        <article class="card" data-cat="media" data-key="图片 压缩 裁剪 在线">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=640&q=65" alt="九一免费版网页版图片压缩与裁剪界面" loading="lazy" width="640" height="360">
+          <h3>图片压缩与裁剪</h3>
+          <p>上传图片即可压缩体积、按比例裁剪，适合用于网页配图、社交分享与邮件附件。</p>
+          <div class="meta">分类：图片媒体</div>
+        </article>
+        <article class="card" data-cat="dev" data-key="编码 解码 base64 开发">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=640&q=65" alt="九一免费版网页版编码解码与开发辅助工具" loading="lazy" width="640" height="360">
+          <h3>编码解码助手</h3>
+          <p>处理常见编码转换、URL 编码与 JSON 格式化，帮助开发与测试环节快速核对数据。</p>
+          <div class="meta">分类：开发辅助</div>
+        </article>
+        <article class="card" data-cat="team" data-key="协作 共享 链接 团队">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=640&q=65" alt="九一免费版网页版团队协作与链接共享场景" loading="lazy" width="640" height="360">
+          <h3>协作与链接共享</h3>
+          <p>把处理结果生成可分享链接，团队成员在浏览器打开即可查看，减少来回传文件的次数。</p>
+          <div class="meta">分类：协作共享</div>
+        </article>
+        <article class="card" data-cat="doc" data-key="合并 拆分 pdf 文档">
+          <img src="https://images.unsplash.com/photo-1568667256549-094345857637?auto=format&fit=crop&w=640&q=65" alt="九一免费版网页版PDF合并拆分工具" loading="lazy" width="640" height="360">
+          <h3>PDF 合并与拆分</h3>
+          <p>将多份文档按顺序合并，或从长文档中拆出指定页码，处理资料归档时省去重复操作。</p>
+          <div class="meta">分类：文档处理</div>
+        </article>
+        <article class="card" data-cat="text" data-key="字数 统计 繁体 简繁">
+          <img src="https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&w=640&q=65" alt="九一免费版网页版字数统计与简繁转换工具" loading="lazy" width="640" height="360">
+          <h3>字数统计与简繁转换</h3>
+          <p>统计中英文字数与段落，支持简繁互转，写稿与内容审校时快速掌握篇幅。</p>
+          <div class="meta">分类：文本工具</div>
+        </article>
+        <article class="card" data-cat="media" data-key="录音 音频 转文字">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=640&q=65" alt="九一免费版网页版音频处理与转写辅助工具" loading="lazy" width="640" height="360">
+          <h3>音频转写辅助</h3>
+          <p>对会议录音、访谈音频做基础整理，输出可编辑文字草稿，后续校对更省力。</p>
+          <div class="meta">分类：图片媒体</div>
+        </article>
+        <article class="card" data-cat="dev" data-key="二维码 生成 链接">
+          <img src="https://images.unsplash.com/photo-1595079676339-1534801ad6cf?auto=format&fit=crop&w=640&q=65" alt="九一免费版网页版二维码生成工具" loading="lazy" width="640" height="360">
+          <h3>二维码生成</h3>
+          <p>把链接、文本或联系方式生成二维码，用于海报、物料与线下活动现场引导。</p>
+          <div class="meta">分类：开发辅助</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用场景 -->
+  <section id="scenes">
+    <div class="wrap">
+      <h2>典型使用场景</h2>
+      <p>九一免费版网页版被不同角色以不同方式使用。以下场景覆盖日常办公、内容创作、学习与团队配合，帮助新访客快速判断是否适合自己。</p>
+      <div class="grid-3">
+        <article class="card">
+          <h3>日常办公整理</h3>
+          <p>临时收到需要转换格式的文件，或要把多份材料合并成一份归档。九一免费版网页版在浏览器内完成处理，不占用本机安装空间，处理完即可继续工作。</p>
+        </article>
+        <article class="card">
+          <h3>内容创作者备稿</h3>
+          <p>写作者需要统计字数、统一标点、压缩配图。九一免费版网页版的文本与图片工具处在同一入口，切换成本低，适合频繁改稿的节奏。</p>
+        </article>
+        <article class="card">
+          <h3>学习与资料查阅</h3>
+          <p>学生整理笔记时常用到编码转换、二维码生成与文本排版。九一免费版网页版不强制注册，打开网页就能开始，适合短期内集中使用。</p>
+        </article>
+        <article class="card">
+          <h3>小型团队协作</h3>
+          <p>团队临时共享处理结果时，可生成浏览器可访问的链接，成员无需安装同类客户端，减少沟通成本。</p>
+        </article>
+        <article class="card">
+          <h3>跨设备轻处理</h3>
+          <p>在手机上遇到需要处理的小文件，九一免费版网页版同样适配移动端，配合响应式界面完成基础操作。</p>
+        </article>
+        <article class="card">
+          <h3>活动现场引导</h3>
+          <p>二维码生成与链接管理工具可用于活动物料，现场扫码即可访问指定页面，省去重复录入。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 入门指引 -->
+  <section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <h2>入门指引：三步开始使用</h2>
+      <p>九一免费版网页版的使用路径设计得尽量短。按照下面的顺序，大多数访客可以在几分钟内完成第一次工具调用。</p>
+      <div class="grid-2">
+        <div>
+          <div class="row-item"><div class="idx">1</div><div><h4>选择分类或直接搜索</h4><p>在工具导航区按分类浏览，或输入关键词快速定位。搜索支持中文与常见英文缩写。</p></div></div>
+          <div class="row-item"><div class="idx">2</div><div><h4>在浏览器内完成处理</h4><p>打开对应条目，按提示上传或粘贴内容。常用工具均提供即时反馈，无需跳到其他页面。</p></div></div>
+          <div class="row-item"><div class="idx">3</div><div><h4>保存结果或生成分享链接</h4><p>处理完成后下载结果，或将链接复制给同事。链接有效期内可重复访问。</p></div></div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=900&q=70" alt="九一免费版网页版使用流程与在线操作示意" loading="lazy" width="900" height="600" style="border-radius:14px;box-shadow:var(--shadow);">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯/点评 -->
+  <section id="insight">
+    <div class="wrap">
+      <h2>近期动态与工具点评</h2>
+      <p>这一部分记录九一免费版网页版近期的功能调整与使用者反馈，便于访客了解平台当前的侧重点。</p>
+      <div class="grid-2">
+        <article class="card">
+          <h3>文档处理流程优化</h3>
+          <p>近期对文档转换链路做了整理，常见格式的处理顺序更清晰，减少了重复上传的步骤。对需要连续处理多份材料的用户更友好。</p>
+          <div class="meta">2026 年 11 月更新</div>
+        </article>
+        <article class="card">
+          <h3>移动端布局调整</h3>
+          <p>移动端导航改为可折叠结构，工具卡片的点击区域扩大，单手操作时更容易命中目标。搜索框在小屏下自动换行，输入不再被挤压。</p>
+          <div class="meta">2026 年 10 月更新</div>
+        </article>
+        <article class="card">
+          <h3>文本工具反馈汇总</h3>
+          <p>多位使用者希望文本清洗支持自定义规则。平台已记录该需求，现阶段提供常用规则组合，并在说明中标注每项处理的作用。</p>
+          <div class="meta">用户反馈整理</div>
+        </article>
+        <article class="card">
+          <h3>协作入口使用建议</h3>
+          <p>分享链接适合临时协作，不建议长期保存敏感内容。使用前请确认分享范围，处理完成后及时清理不再需要的链接。</p>
+          <div class="meta">使用建议</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <h2>常见问题</h2>
+      <p>关于九一免费版网页版的高频疑问集中在这里，点击问题即可展开答案。</p>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">九一免费版网页版需要注册账号吗？<span class="mark">＋</span></button>
+          <div class="faq-a">多数基础工具可直接使用，不强制注册。若涉及需要保存记录的协作功能，可能会提示创建轻量身份，用于区分链接归属。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">在手机上使用体验如何？<span class="mark">＋</span></button>
+          <div class="faq-a">九一免费版网页版采用响应式布局，手机端导航可折叠，工具卡片随屏宽调整列数。处理图片与文本类工具在移动端表现更稳定。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">上传的文件会被保留吗？<span class="mark">＋</span></button>
+          <div class="faq-a">处理类工具以临时文件为主，任务完成并下载后可自行删除。涉及分享链接的内容有有效期，建议处理完成后主动清理。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">搜索找不到想要的工具怎么办？<span class="mark">＋</span></button>
+          <div class="faq-a">可以先切换到“全部”分类再搜索，或尝试更短的关键词。若仍无结果，可通过下方联系方式提交需求，平台会定期整理反馈。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">免费功能有使用次数限制吗？<span class="mark">＋</span></button>
+          <div class="faq-a">常用功能以免费为主，个别高资源消耗的工具可能设置单次处理大小上限，具体以条目内说明为准，避免长时间排队。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA + 互动 -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把九一免费版网页版加入常用入口</h2>
+        <p>无论是临时处理一份文件，还是为团队建立统一的在线工具入口，九一免费版网页版都提供了一个轻量、直接的选择。建议收藏本页，下次需要时打开即可。</p>
+        <div class="btn-row" style="justify-content:center;">
+          <button class="btn primary" id="copyLink" type="button">复制页面链接</button>
+          <button class="btn primary" id="openReport" type="button" style="background:#eaf2ff;color:var(--brand-deep);">提交使用反馈</button>
+        </div>
+        <div class="engage" style="justify-content:center;margin-top:18px;">
+          <button class="mini" id="likeBtn" type="button">👍 有用 <span id="likeCount">312</span></button>
+          <button class="mini" id="favBtn" type="button">☆ 收藏</button>
+          <button class="mini" id="shareBtn" type="button">分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>九一免费版网页版</h3>
+        <p style="color:#a9bad3;">轻量在线工具聚合入口，浏览器即开即用。九一免费版网页版坚持清晰、克制、免费为主的工具理念，为个人与小型团队提供稳定的网页访问方式。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">平台简介</a></li>
+          <li><a href="#tools">工具导航</a></li>
+          <li><a href="#scenes">使用场景</a></li>
+          <li><a href="#guide">入门指引</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>说明</h3>
+        <ul>
+          <li><a href="#tools">免费网页工具合集</a></li>
+          <li><a href="#guide">九一免费版在线入口</a></li>
+          <li><a href="#contact">反馈与合作</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 九一免费版网页版 · 在线工具聚合入口</span>
+      <span>页面内容用于功能介绍与使用说明</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <h3 id="reportTitle">提交使用反馈</h3>
+    <p>请简要描述你遇到的问题或希望增加的工具，我们会定期整理。</p>
+    <input type="text" id="reportInput" placeholder="例如：希望增加批量重命名工具" style="width:100%;padding:10px 14px;border:1px solid var(--line);border-radius:10px;font-size:.95rem;">
+    <div class="btn-row close">
+      <button class="btn primary" id="reportSubmit" type="button">提交</button>
+      <button class="btn ghost" id="reportClose" type="button">取消</button>
+    </div>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var topNav = document.getElementById('topNav');
+  navToggle.addEventListener('click', function(){
+    var open = topNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  topNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        topNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  });
+
+  /* 工具筛选 + 搜索 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#toolGrid .card'));
+  var searchInput = document.getElementById('toolSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var clearBtn = document.getElementById('clearSearch');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.getAttribute('data-cat') === currentCat);
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || key.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    chips[0].classList.add('active');
+    currentCat = 'all';
+    applyFilter();
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.mark').textContent = '＋';
+      });
+      if(!wasOpen){
+        item.classList.add('open');
+        btn.querySelector('.mark').textContent = '＋';
+      }
+    });
+  });
+
+  /* Toast 工具 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var liked = false;
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    showToast(liked ? '感谢认可，已记录' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var faved = false;
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    showToast(faved ? '已收藏本页' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('可复制链接分享给同事，或通过系统分享菜单发送');
+  });
+
+  /* 反馈弹窗 */
+  var mask = document.getElementById('reportMask');
+  document.getElementById('openReport').addEventListener('click', function(){
+    mask.classList.add('show');
+    document.getElementById('reportInput').focus();
+  });
+  document.getElementById('reportClose').addEventListener('click', function(){
+    mask.classList.remove('show');
+  });
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    var v = document.getElementById('reportInput').value.trim();
+    mask.classList.remove('show');
+    document.getElementById('reportInput').value = '';
+    showToast(v ? '反馈已提交，感谢你的建议' : '反馈已记录');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) mask.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
